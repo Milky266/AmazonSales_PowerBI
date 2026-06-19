@@ -13,7 +13,7 @@ The dataset contains **128,975 order records** from an Amazon India clothing ret
 | Records | ~129K transactions |
 | Time period | 31 Mar 2022 – 29 Jun 2022 |
 | Currency | INR |
-| Product categories | 9 (Set, Kurta, Western Dress, Top, Ethnic Dress, Bottom, Saree, Blouse, Dupatta) |
+| Product categories | 9 |
 | Geographic coverage | 69 Indian states / union territories |
 | Total sales value | ~₹78.6M |
 
