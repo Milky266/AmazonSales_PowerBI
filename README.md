@@ -19,6 +19,24 @@ The dataset contains **128,975 order records** from an Amazon India clothing ret
 
 **Key fields:** `Order ID`, `Date`, `Status`, `Fulfilment` (Amazon vs Merchant), `Sales Channel`, `Category`, `Size`, `SKU`, `ASIN`, `Qty`, `Amount`, `ship-city`, `ship-state`, `ship-postal-code`, and `B2B` flag.
 
+## Key Insights
+
+- **Revenue concentration**: Just 3 of 9 categories — *Set*, *Kurta*, and *Western Dress* — drive the vast majority of the ₹78.47M revenue, with Set alone contributing close to half.
+- **Promotion impact**: 68.18% of revenue is tied to promotional orders, with the *Set* category showing the widest gap between promoted and non-promoted sales (~3x).
+- **Fulfilment reliability**: Amazon-fulfilled orders hit a near-100% successful order rate across both Expedited and Standard shipping, while Merchant-fulfilled orders lag behind — a clear signal for fulfilment strategy.
+- **Revenue trend**: Monthly revenue declined from ~₹28M in April to ~₹24M in June, suggesting a cooling trend worth investigating (seasonality vs. demand shift).
+- **Pricing spread**: Average selling price varies widely by category — from ₹305 (Dupatta) to ₹815 (Saree) — with *Set* balancing high volume and mid-range price to become the top revenue driver.
+- **Overall performance**: 90.44% successful order rate across 116K units sold, at an average order value of ₹695.34.
+
+**Sales Summary**
+![Sales Summary](Summary.png)
+
+**Product Performance**
+![Product Performance](Product_Performance.png)
+
+**Order Fulfilment & Success Rate**
+![Successful Order Rate](Successful_Order_Rate.png)
+
 ## Tools Used
 
 - **Power BI Desktop** — data modeling, DAX, and dashboard development
